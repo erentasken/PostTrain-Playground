@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Training outputs and logs
+outputs/
+*.log
+
+# Local/editor/system files
+.codex
+.DS_Store
+.idea/
+.vscode/

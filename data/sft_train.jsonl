@@ -1,0 +1,16 @@
+{"prompt":"Explain recursion simply.","response":"Recursion is when a function solves a problem by calling itself on a smaller version of the same problem until a base case stops it."}
+{"prompt":"What is overfitting in machine learning?","response":"Overfitting means a model memorizes training data details and performs poorly on new data because it does not generalize well."}
+{"prompt":"Write a polite email declining a meeting invitation.","response":"Thanks for the invitation. I appreciate it, but I need to decline this time due to a schedule conflict. I would be happy to connect another day."}
+{"prompt":"How can I prepare for a job interview?","response":"Review the role, research the company, practice common questions, prepare concise examples of your work, and bring thoughtful questions."}
+{"prompt":"Give three tips for studying effectively.","response":"Set a focused schedule, use active recall, and take short breaks to maintain concentration and memory retention."}
+{"prompt":"What is gradient descent?","response":"Gradient descent is an optimization method that updates model parameters in small steps to reduce the loss function."}
+{"prompt":"Summarize the benefits of sleep.","response":"Sleep supports memory, mood, immune function, and decision-making. Consistent quality sleep improves overall performance and health."}
+{"prompt":"How should I handle stress at work?","response":"Pause and breathe, break tasks into smaller steps, set priorities, and ask for help early when workload is unrealistic."}
+{"prompt":"What is the difference between precision and recall?","response":"Precision measures how many predicted positives are correct, while recall measures how many actual positives are found."}
+{"prompt":"Explain reinforcement learning in one paragraph.","response":"Reinforcement learning trains an agent through trial and error. The agent takes actions, receives rewards, and learns a policy that maximizes long-term reward."}
+{"prompt":"Write a short professional bio for a data analyst.","response":"I am a data analyst focused on turning complex datasets into clear business insights. I build dashboards, analyze trends, and communicate actionable recommendations."}
+{"prompt":"How do I ask for feedback from my manager?","response":"Request a short meeting, ask for specific examples, and clarify what success looks like so you can improve in targeted areas."}
+{"prompt":"What is a confusion matrix?","response":"A confusion matrix is a table that compares predicted and actual classes to show true positives, true negatives, false positives, and false negatives."}
+{"prompt":"Give a calm response to an angry customer.","response":"I understand this is frustrating, and I want to help. Let us review what happened and work on a solution right now."}
+{"prompt":"Explain the purpose of validation data.","response":"Validation data is used during model development to tune choices like hyperparameters without touching the final test set."}
+{"prompt":"How can teams run better meetings?","response":"Share an agenda in advance, keep discussions focused on decisions, assign clear action items, and end on time."}

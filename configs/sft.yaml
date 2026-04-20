@@ -1,0 +1,34 @@
+seed: 42
+model_name: distilgpt2
+train_file: data/sft_train.jsonl
+output_dir: outputs/sft_model
+device: cpu
+
+max_length: 256
+learning_rate: 0.0002
+num_train_epochs: 2
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+warmup_ratio: 0.03
+weight_decay: 0.0
+logging_steps: 2
+save_strategy: epoch
+lr_scheduler_type: cosine
+optim: adamw_torch
+gradient_checkpointing: false
+
+lora:
+  enabled: true
+  r: 8
+  alpha: 16
+  dropout: 0.05
+  target_modules:
+    - c_attn
+    - c_proj
+
+prompt_template: |
+  ### Instruction:
+  {prompt}
+
+  ### Response:
+  {response}

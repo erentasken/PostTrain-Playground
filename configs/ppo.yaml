@@ -1,0 +1,18 @@
+seed: 42
+sft_model_path: outputs/sft_model
+reward_model_path: outputs/reward_model
+prompts_file: data/rlhf_prompts.jsonl
+output_dir: outputs/ppo_model
+device: cpu
+
+max_prompt_length: 128
+max_new_tokens: 64
+num_ppo_steps: 20
+
+learning_rate: 0.00001
+batch_size: 1
+mini_batch_size: 1
+gradient_accumulation_steps: 1
+target_kl: 0.1
+cliprange: 0.2
+logging_steps: 1
